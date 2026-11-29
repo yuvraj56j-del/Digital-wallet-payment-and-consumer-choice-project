@@ -60,6 +60,18 @@ python -m venv .venv
 pip install -r requirements.txt
 jupyter notebook
 ```
+## Folder Structure
+
+```text
+data/
+├── raw/
+├── processed/
+
+docs/
+notebooks/
+report/
+visuals/
+```
 
 ## Project Progress
 
