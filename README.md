@@ -2,6 +2,7 @@
 Analyze a dataset on AI generated digital wallet transactions dataset of Kenya to understand what customers spend on, how they spend, where and when they pay, and where payments fail. The aim is to recommend ways to improve the wallet experience.
 
 **Dataset Provenance**
+
 This project uses a synthetic, AI-generated dataset that was created for educational purposes and approved by the lecturer. The dataset does not contain real personal or financial data.
 
 For detailed information about the dataset source and generation process, see: https://github.com/yuvraj56j-del/Digital-wallet-payment-and-consumer-choice-project/blob/main/data/DATA_SOURCE.md
