@@ -1,6 +1,6 @@
 # Findings Summary: Digital Wallet Transactions and Consumer Habits
 
-**Data:** 18,000 synthetic digital wallet transactions from Kenya, 2025 (cleaned). The charts use successful payments with a valid KES amount that are not flagged as outliers (16,381 rows). Figures are in `visuals/` and the code is in `notebooks/04_visualization.ipynb`.
+**Data:** 18,000 synthetic digital wallet transactions from Kenya, 2025 (cleaned). The charts use successful payments with a valid KES amount that are not flagged as outliers (16,381 rows). Figures are in `visuals/week4_work/` and the code is in `notebooks/04_visualization.ipynb`.
 
 ## Conclusions
 
