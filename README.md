@@ -73,6 +73,19 @@ report/
 visuals/
 ```
 
+## Execution Steps
+
+Run the notebooks from inside the `notebooks/` folder in the following order:
+
+1. `01_foundations.ipynb`
+2. `02_exploration.ipynb`
+3. `03_cleaning_analysis.ipynb`
+   - Creates:
+     `data/processed/digital_payment_transactions_cleaned.csv`
+4. `04_visualization.ipynb`
+   - Uses the cleaned dataset
+   - Saves charts to the `visuals/` folder
+
 ## Project Progress
 
 | Week | Focus | Deliverables | Status |
