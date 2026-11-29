@@ -1,6 +1,8 @@
 # Digital-wallet-payment-and-consumer-choice-project
 Analyze a dataset on AI generated digital wallet transactions dataset of Kenya to understand what customers spend on, how they spend, where and when they pay, and where payments fail. The aim is to recommend ways to improve the wallet experience.
 
+**Dataset Provenance:** https://github.com/yuvraj56j-del/Digital-wallet-payment-and-consumer-choice-project/blob/main/data/DATA_SOURCE.md
+
 # Project 06: Digital Wallet Transactions and Consumer Habits
 
 DSA 1080A Programming for Data Science | Future Data Lab group project
