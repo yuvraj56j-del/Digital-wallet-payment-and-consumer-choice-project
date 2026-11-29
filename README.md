@@ -1,12 +1,6 @@
 # Digital-wallet-payment-and-consumer-choice-project
 Analyze a dataset on AI generated digital wallet transactions dataset of Kenya to understand what customers spend on, how they spend, where and when they pay, and where payments fail. The aim is to recommend ways to improve the wallet experience.
 
-**Dataset Provenance**
-
-This project uses a synthetic, AI-generated dataset that was created for educational purposes and approved by the lecturer. The dataset does not contain real personal or financial data.
-
-For detailed information about the dataset source and generation process, see: https://github.com/yuvraj56j-del/Digital-wallet-payment-and-consumer-choice-project/blob/main/data/DATA_SOURCE.md
-
 # Project 06: Digital Wallet Transactions and Consumer Habits
 
 DSA 1080A Programming for Data Science | Future Data Lab group project
@@ -49,6 +43,23 @@ We analysed a synthetic 2025 digital wallet transactions dataset of Kenya to und
 | Godwinfrey | Data Source Documentation | data/DATA_SOURCE.md |
 | Ismail | Schema Documentation | docs/dataset_schema.md (reviewed and verified column descriptions) |
 | Morris | Notebook Updates and Evidence | Notebook changes and project screenshots |
+
+**Dataset Provenance**
+
+This project uses a synthetic, AI-generated dataset that was created for educational purposes and approved by the lecturer. The dataset does not contain real personal or financial data.
+
+For detailed information about the dataset source and generation process, see: https://github.com/yuvraj56j-del/Digital-wallet-payment-and-consumer-choice-project/blob/main/data/DATA_SOURCE.md
+
+## Installation
+
+```bash
+git clone https://github.com/yuvraj56j-del/Digital-wallet-payment-and-consumer-choice-project.git
+cd Digital-wallet-payment-and-consumer-choice-project
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+jupyter notebook
+```
 
 ## Project Progress
 
