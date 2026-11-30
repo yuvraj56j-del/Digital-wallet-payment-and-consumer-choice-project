@@ -173,7 +173,16 @@ Run the notebooks from inside the `notebooks/` folder in the following order:
 - Data dictionary: https://github.com/yuvraj56j-del/Digital-wallet-payment-and-consumer-choice-project/blob/main/docs/data_dictionary.md
 - Quality audit: https://github.com/yuvraj56j-del/Digital-wallet-payment-and-consumer-choice-project/blob/main/docs/quality_audit.md
 
-## Week 3: Cleaning and First Analysis
+**Week 3: Cleaning and first analysis** (divided by notebook section and completed jointly; first versions pushed through Morris's account, with the cleaning log drafted by all and finalised by Nduta)
+
+| Member | Contribution | Files |
+|---|---|---|
+| Yuvraj | Member 1 and 7 sections: setup, helper functions, cleaning plan and Questions 5 to 7 | `notebooks/03_cleaning_analysis.ipynb` |
+| Ismail | Member 2 section: missing values and duplicates | `notebooks/03_cleaning_analysis.ipynb` |
+| Morris | Member 4 section (amounts); pushed the Week 3 deliverables | `notebooks/03_cleaning_analysis.ipynb`, `data/processed/digital_payment_transactions_cleaned.csv` |
+| Godwinfrey | Member 4 section (timestamps and date columns) | `notebooks/03_cleaning_analysis.ipynb` |
+| Nduta | Member 5 section (save and validate, before/after summary); finalised the cleaning log | `notebooks/03_cleaning_analysis.ipynb`, `docs/cleaning_log.md` |
+| Jediel | Member 6 section: Questions 1 to 4 (spending by category, segment, region and month) | `notebooks/03_cleaning_analysis.ipynb` |
 
 **What we did**
 - Cleaned a copy of the raw data (the raw file is never changed) and saved it to `data/processed/digital_payment_transactions_cleaned.csv`: 18,000 rows x 17 columns, above the 15,000 x 10 minimum.
