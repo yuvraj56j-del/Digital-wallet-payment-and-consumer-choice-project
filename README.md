@@ -124,6 +124,17 @@ Run the notebooks from inside the `notebooks/` folder in the following order:
 | 2 | Inspect, validate and profile the dataset | `02_exploration.ipynb`, data dictionary, quality audit table | Done |
 | 3 | Cleaning and first analysis | | In progress |
 
+**Week 1: Problem definition, data acquisition and repository setup** (each member committed their own files)
+
+| Member | Contribution | Files |
+|---|---|---|
+| Yuvraj | Created the repository and the initial `README.md` | `README.md` |
+| Morris | Created the 01 notebook and uploaded the Week 1 row/column screenshot | `notebooks/01_foundations.ipynb`, `visuals/week1.proof.data.png` |
+| Godwinfrey | Wrote and uploaded the group proposal; added the raw dataset to the repository | `report/Group06_Proposal.pdf`, `data/raw/digital_payment_transactions_dirty.xlsx` |
+| Nduta | Created and uploaded the dataset schema | `docs/dataset_schema.md` |
+| Ismail | Created and uploaded the data source file | `data/DATA_SOURCE.md` |
+
+
 ## Week 2 Roles and Contributions
 
 | Member | Role | Week 2 task | Brief item | Files |
