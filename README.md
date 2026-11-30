@@ -21,7 +21,9 @@ We analysed a synthetic 2025 digital wallet transactions dataset of Kenya to und
 4. How do total monthly transaction value and transaction count change across 2025?
 5. Which weekday and which hour of the day are the busiest?
 6. Which payment channels have the highest failure rate?
-7. Do failed or reversed transactions differ in amount from successful ones?
+7. Which regions have the highest failure rate?
+8. (Extra) Do failed or reversed transactions differ in amount from successful ones?
+*Question numbers follow the notebooks. Our proposal listed the same seven questions in a different order, so Question 3 (weekday and hour) is Question 5 here, Question 4 (channel failure rate) is Question 6, Question 5 (regions) is Question 3 and Question 6 (monthly trend) is Question 4. Question 8 is an extra we added.*
 
 **Team Members**
 | No. | Full Name | Student ID |
