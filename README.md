@@ -206,14 +206,17 @@ Run the notebooks from inside the `notebooks/` folder in the following order:
 - Cleaning log: `docs/cleaning_log.md`
 - Processed dataset: `data/processed/digital_payment_transactions_cleaned.csv`
 
-## Week 3 Roles and Contributions
+**Week 4: Visualisation and findings** (worked on jointly; pushed through Yuvraj's account)
 
-| Member | What they did in Week 3 | Files |
+| Member | Contribution | Files |
 |---|---|---|
-| Yuvraj | | |
-| Godwinfrey | | |
-| Nduta | | |
-| Morris | | |
-| Ismail | | |
-| Jediel | | |
+| Yuvraj | Completed Parts 1, 2 and 5 of the visualisation and analysis work, and pushed it to the repository | `notebooks/04_visualization.ipynb`, `report/findings_summary.md` |
+| Morris | Completed all remaining charts and visual deliverables | `notebooks/04_visualization.ipynb`, `visuals/week4_work/` |
+
+**Week 5: Reproduce, document, submit and defend**
+
+| Member | Contribution | Files |
+|---|---|---|
+| Yuvraj | Finalised and updated the README | `README.md` |
+| Morris | Uploaded the final report PDF and drafted the final presentation slides | `report/final_report.pdf`, `presentation/final_slides.pdf` 
 
