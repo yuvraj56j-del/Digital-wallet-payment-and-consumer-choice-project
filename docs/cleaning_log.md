@@ -14,8 +14,10 @@ Every cleaning decision is recorded here with its reason. The raw file `data/raw
 | 8 | timestamp | 22 invalid values and 62 blanks | 84 | Converted to datetime; invalid values become blank (NaT); added `month`, `hour`, `weekday` | Dates cannot be guessed; rows are kept for non-time analysis | 4 |
 | 9 | day_of_week | Spelling variants and 144 blanks | 310 spelling variants corrected; 144 blanks rebuilt (0 weekday mismatches found against valid timestamps) | Rebuilt from the timestamp where the timestamp is valid | The timestamp is the more reliable source | 4 |
 | 10 | all columns | Row count after cleaning | 18,000 before and after | No rows dropped | Keeps the dataset above the 15,000 row minimum | 5 |
+| 11 | transaction_id | Leading or trailing spaces in IDs | 45 | Spaces removed (strip); IDs not otherwise changed | A space makes the same ID look different, so repeated IDs would be missed | 3 |
 
 ## Validation
 - Raw rows x columns: 18,000 x 10. Processed rows x columns: 18,000 x 17 (the extra columns are the flags and date parts).
 - `meets_size()` result: True. Processed file: `data/processed/digital_payment_transactions_cleaned.csv`.
 - Before/after summary: see section 9 of `notebooks/03_cleaning_analysis.ipynb`.
+- Fields corrected in total: 1,780 = 1,707 category and weekday cells (row 3) + 20 currency variants (row 4) + 8 amount values (row 5) + 45 transaction ID spaces (row 11).
