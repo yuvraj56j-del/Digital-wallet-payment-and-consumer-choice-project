@@ -135,15 +135,15 @@ Run the notebooks from inside the `notebooks/` folder in the following order:
 | Ismail | Created and uploaded the data source file | `data/DATA_SOURCE.md` |
 
 
-## Week 2 Roles and Contributions
+**Week 2: Inspection, validation and quality audit** (worked on jointly; pushed through Yuvraj's account, apart from Morris's own pushes of the 20 November notebook update and the `docs/` reorganisation)
 
-| Member | Role | Week 2 task | Brief item | Files |
-|---|---|---|---|---|
-| NAME | Project lead | Wrote the five initial observations with evidence, updated the README and progress table, checked that everyone committed | 6 | `README.md`, observations section of `notebooks/02_exploration.ipynb` |
-| NAME | Data lead | Built and checked the data dictionary for all 10 columns (type, meaning, categories, expected missing values) | 3 | `docs/data_dictionary.md` |
-| NAME | Loading and first-look lead | Loaded the data from a relative path and ran `head(10)`, `tail(5)`, `shape`, `info()`, `dtypes` and `describe(include="all")` | 1, 2 | `notebooks/02_exploration.ipynb` (sections 1-2) |
-| NAME | Validation lead | Wrote the reusable functions (`validate_columns()`, `summarize_missingness()`) and ran the checks for nulls, duplicates, invalid amounts, categories and date parsing without changing the source data | 4, 5 | `notebooks/02_exploration.ipynb` (sections 3-4) |
-| NAME | Audit lead | Wrote the quality audit table and the three potential data-quality issues with evidence | 4, 6 | `docs/quality_audit.md`, issues section of `notebooks/02_exploration.ipynb` |
+| Member | Contribution | Files |
+|---|---|---|
+| Yuvraj | Started the 02 notebook: data loading and first-look inspection functions; pushed the deliverables | `notebooks/02_exploration.ipynb` (sections 1-2), `README.md` |
+| Morris | Added the reusable functions and the missing-values handling in the 02 notebook; wrote the data dictionary | `notebooks/02_exploration.ipynb` (sections 3-5), `docs/data_dictionary.md` |
+| Godwinfrey | Added the duplicates and invalid numeric range checks | `notebooks/02_exploration.ipynb` (sections 6-7) |
+| Ismail | Added the inconsistent-category checks and the timestamp/date parsing | `notebooks/02_exploration.ipynb` (sections 8-9) |
+| Nduta | Wrote the quality audit table, the initial observations and the potential data-quality issues | `docs/quality_audit.md`, `notebooks/02_exploration.ipynb` (sections 10 onward) |
 
 *Jediel joined the group at the start of Week 3, so he has no Week 1 or Week 2 tasks.*
 
