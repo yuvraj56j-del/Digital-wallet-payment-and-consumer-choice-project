@@ -22,8 +22,14 @@ We analysed a synthetic 2025 digital wallet transactions dataset of Kenya to und
 5. Which weekday and which hour of the day are the busiest?
 6. Which payment channels have the highest failure rate?
 7. Which regions have the highest failure rate?
-8. (Extra) Do failed or reversed transactions differ in amount from successful ones?
-*Question numbers follow the notebooks. Our proposal listed the same seven questions in a different order, so Question 3 (weekday and hour) is Question 5 here, Question 4 (channel failure rate) is Question 6, Question 5 (regions) is Question 3 and Question 6 (monthly trend) is Question 4. Question 8 is an extra we added.*
+
+*Question numbers follow the notebooks. Our proposal listed the same seven questions in a different order, so Question 3 (weekday and hour) is Question 5 here, Question 4 (channel failure rate) is Question 6, Question 5 (regions) is Question 3 and Question 6 (monthly trend) is Question 4.*
+
+## Key findings
+
+1. **Spend is concentrated in a few categories.** Shopping (21.6%) and Travel (15.0%) take 36.6% of spend. Travel has only 423 payments but a median of KES 7,034, against KES 276 for Transport.
+2. **Activity is concentrated in Nairobi and Mombasa but is otherwise steady.** Nairobi has 31.6% of transactions, and Nairobi plus Mombasa 45.8%. Monthly activity is flat, and weekdays and hours are nearly even.
+3. **Typical payments are small, and failures are rare.** The median payment is KES 1,011, and 73.1% of payments are under KES 2,000. The overall failure rate is 3.45%; by channel it ranges from 3.05% to 3.91%. By region, it ranges from 2.28% (Nakuru) to 4.44% (Kiambu), based on only 15 to 200 failed payments per region.
 
 **Team Members**
 | No. | Full Name | Student ID |
