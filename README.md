@@ -33,17 +33,6 @@ We analysed a synthetic 2025 digital wallet transactions dataset of Kenya to und
 | 5. | Ismail Hassan | 202606767 |
 | 6. | Jediel Njagi Wambura | 2026014700 |
 
-
-## Team Member Responsibilities for WEEK ONE
-
-| Member Name | Responsibility | Deliverable |
-|------------|---------------|-------------|
-| Yuvraj | Project Documentation | README.md |
-| Nduta | Project Proposal | report/Group06_Proposal.pdf |
-| Godwinfrey | Data Source Documentation | data/DATA_SOURCE.md |
-| Ismail | Schema Documentation | docs/dataset_schema.md (reviewed and verified column descriptions) |
-| Morris | Notebook Updates and Evidence | Notebook changes and project screenshots |
-
 **Dataset Provenance**
 
 This project uses a synthetic, AI-generated dataset that was created for educational purposes and approved by the lecturer. The dataset does not contain real personal or financial data.
