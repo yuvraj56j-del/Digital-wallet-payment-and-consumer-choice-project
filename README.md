@@ -147,7 +147,7 @@ Run the notebooks from inside the `notebooks/` folder in the following order:
 
 *Jediel joined the group at the start of Week 3, so he has no Week 1 or Week 2 tasks.*
 
-## Week 2: Data Inspection and Quality Audit
+## Data Inspection and Quality Audit
 
 **What we did**
 - Loaded the raw dataset with Pandas and inspected it using `head()`, `tail()`, `shape`, `info()`, `dtypes` and `describe()`.
