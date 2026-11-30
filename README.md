@@ -63,14 +63,44 @@ jupyter notebook
 ## Folder Structure
 
 ```text
-data/
-├── raw/
-├── processed/
-
-docs/
-notebooks/
-report/
-visuals/
+.
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── data/
+│   ├── DATA_SOURCE.md
+│   ├── raw/
+│   │   └── digital_payment_transactions_dirty.xlsx
+│   └── processed/
+│       └── digital_payment_transactions_cleaned.csv
+├── docs/
+│   ├── cleaning_log.md
+│   ├── data_dictionary.md
+│   ├── dataset_schema.md
+│   └── quality_audit.md
+├── notebooks/
+│   ├── 01_foundations.ipynb
+│   ├── 02_exploration.ipynb
+│   ├── 03_cleaning_analysis.ipynb
+│   └── 04_visualization.ipynb
+├── presentation/
+│   └── final_slides.pdf
+├── report/
+│   ├── Group06_Proposal.pdf
+│   ├── findings_summary.md
+│   └── final_report.pdf
+└── visuals/
+    ├── week1.proof.data.png
+    ├── week3_work/
+    │   ├── week3_before_after.png
+    │   ├── week3_size_proof.png
+    │   └── week3_validation.png
+    └── week4_work/
+        ├── fig1_transactions_vs_spend_by_region.png
+        ├── fig2_amount_distribution.png
+        ├── fig3_monthly_trend.png
+        ├── fig4_category_share_of_spend.png
+        └── fig5_amount_by_category_boxplot.png
 ```
 
 ## Execution Steps
