@@ -33,9 +33,7 @@ We analysed a synthetic 2025 digital wallet transactions dataset of Kenya to und
 
 **Team Members**
 | No. | Full Name |
-
-| --- | --- | --- |
-
+| --- | --- |
 | 1. | Yuvraj Rajankumar Thorat |  
 | 2. | Godwinfrey Mwema Gathiru |  
 | 3. | Nduta Gathigi |  
