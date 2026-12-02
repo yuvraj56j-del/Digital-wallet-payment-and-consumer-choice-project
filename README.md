@@ -32,14 +32,14 @@ We analysed a synthetic 2025 digital wallet transactions dataset of Kenya to und
 3. **Typical payments are small, and failures are rare.** The median payment is KES 1,011, and 73.1% of payments are under KES 2,000. The overall failure rate is 3.45%; by channel it ranges from 3.05% to 3.91%. By region, it ranges from 2.28% (Nakuru) to 4.44% (Kiambu), based on only 15 to 200 failed payments per region.
 
 **Team Members**
-| No. | Full Name | Student ID |
+| No. | Full Name |
 | --- | --- | --- |
-| 1. | Yuvraj Rajankumar Thorat | 202604918 |
-| 2. | Godwinfrey Mwema Gathiru | 202609294 |
-| 3. | Nduta Gathigi | 202616126 |
-| 4. | Morris Muhia | 202618102 |
-| 5. | Ismail Hassan | 202606767 |
-| 6. | Jediel Njagi Wambura | 2026014700 |
+| 1. | Yuvraj Rajankumar Thorat |  
+| 2. | Godwinfrey Mwema Gathiru |  
+| 3. | Nduta Gathigi |  
+| 4. | Morris Muhia |
+| 5. | Ismail Hassan |
+| 6. | Jediel Njagi Wambura |  
 
 **Dataset Provenance**
 
